@@ -1,0 +1,9 @@
+data_path: data/raw/titanic.csv
+target_column: Survived
+
+test_size: 0.2
+random_state: 42
+
+model:
+  type: RandomForestClassifier
+  n_estimators: 100
