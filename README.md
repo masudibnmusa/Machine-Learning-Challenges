@@ -15,19 +15,6 @@ The core goal of this repository is to demonstrate clean code formatting, datase
 
 ---
 
-## 📅 Roadmap & Daily Challenge Progress
-
-Below is the automated logging tracker for individual challenges. Each project folder contains its own self-contained logic modules.
-
-| Day / Tracker | Challenge Name | Concepts Covered | Architecture / Tools Used | Status |
-| :---: | :--- | :--- | :--- | :---: |
-| **01** | Titanic Survival Prediction | Exploratory Data Analysis (EDA), Missing Value Imputation, Categorical Encoding | Random Forest, Scikit-Learn ColumnTransformer | ✅ Completed |
-| **02** | Housing Price Regression | Feature Interaction, Outlier Detection, Advanced Scaling | Gradient Boosting, Ridge Regression | ⏳ In Progress |
-| **03** | Customer Segmentation | Unsupervised Learning, Dimensionality Reduction | K-Means Clustering, PCA | 📅 Upcoming |
-| **04** | Text Sentiment Classifier | Tokenization, TF-IDF, Sparse Matrix Representations | Naive Bayes, NLTK | 📅 Upcoming |
-
----
-
 ## 🏗️ Production Project Blueprint
 
 When implementing standalone modular projects, the repository adheres to a strict, production-ready enterprise workflow instead of single-file script dumps:
