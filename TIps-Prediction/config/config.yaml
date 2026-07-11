@@ -1,0 +1,9 @@
+data_path : data/raw/tips.csv
+target_column : tip
+
+test_size : 0.2
+random_state : 42
+
+model :
+  type: RandomForestRegressor
+  n_estimators: 100
